@@ -128,68 +128,68 @@ document.querySelectorAll('.project-card').forEach(card => {
   updateDisplay(itemId);
 });
 
-function updateDisplay(itemId) {
-  // Ищем элементы с классами и data-id
-  const likesSpan = document.querySelector(`.likes-count[data-id="${itemId}"]`);
-  const viewsSpan = document.querySelector(`.views-count[data-id="${itemId}"]`);
-  const ratingSpan = document.querySelector(`.rating-count[data-id="${itemId}"]`);
+// function updateDisplay(itemId) {
+//   // Ищем элементы с классами и data-id
+//   const likesSpan = document.querySelector(`.likes-count[data-id="${itemId}"]`);
+//   const viewsSpan = document.querySelector(`.views-count[data-id="${itemId}"]`);
+//   const ratingSpan = document.querySelector(`.rating-count[data-id="${itemId}"]`);
 
-  if (likesSpan)
-    likesSpan.textContent = localStorage.getItem(`likes-${itemId}`);
-  if (viewsSpan)
-    viewsSpan.textContent = localStorage.getItem(`views-${itemId}`);
-  if (ratingSpan)
-    ratingSpan.textContent = localStorage.getItem(`rating-${itemId}`);
-}
+//   if (likesSpan)
+//     likesSpan.textContent = localStorage.getItem(`likes-${itemId}`);
+//   if (viewsSpan)
+//     viewsSpan.textContent = localStorage.getItem(`views-${itemId}`);
+//   if (ratingSpan)
+//     ratingSpan.textContent = localStorage.getItem(`rating-${itemId}`);
+// }
 
-// Обработчики лайков
-document.querySelectorAll('.like-button').forEach(btn => {
-  btn.addEventListener('click', () => {
-    const itemId = btn.dataset.id;
-    let likes = parseInt(localStorage.getItem(`likes-${itemId}`), 10) || 0;
-    likes++;
-    localStorage.setItem(`likes-${itemId}`, likes.toString());
-    updateDisplay(itemId);
-  });
-});
+// // Обработчики лайков
+// document.querySelectorAll('.like-button').forEach(btn => {
+//   btn.addEventListener('click', () => {
+//     const itemId = btn.dataset.id;
+//     let likes = parseInt(localStorage.getItem(`likes-${itemId}`), 10) || 0;
+//     likes++;
+//     localStorage.setItem(`likes-${itemId}`, likes.toString());
+//     updateDisplay(itemId);
+//   });
+// });
 
-// Обработчики просмотров
-document.querySelectorAll('.project-card').forEach(card => {
-  const itemId = card.dataset.id;
-  const viewsSpan = document.querySelector(`.views-count[data-id="${itemId}"]`);
-  let viewsCount = parseInt(localStorage.getItem(`views-${itemId}`), 10) || 0;
-  if (viewsSpan) viewsSpan.textContent = viewsCount;
+// // Обработчики просмотров
+// document.querySelectorAll('.project-card').forEach(card => {
+//   const itemId = card.dataset.id;
+//   const viewsSpan = document.querySelector(`.views-count[data-id="${itemId}"]`);
+//   let viewsCount = parseInt(localStorage.getItem(`views-${itemId}`), 10) || 0;
+//   if (viewsSpan) viewsSpan.textContent = viewsCount;
 
-  card.addEventListener('mouseenter', () => {
-    viewsCount++;
-    localStorage.setItem(`views-${itemId}`, viewsCount.toString());
-    if (viewsSpan) viewsSpan.textContent = viewsCount;
-  });
-});
+//   card.addEventListener('mouseenter', () => {
+//     viewsCount++;
+//     localStorage.setItem(`views-${itemId}`, viewsCount.toString());
+//     if (viewsSpan) viewsSpan.textContent = viewsCount;
+//   });
+// });
 
-// Обработчик рейтинга
-document.querySelectorAll('.star-button').forEach(btn => {
-  btn.addEventListener('click', () => {
-    const itemId = btn.dataset.id;
-    let rating = parseFloat(localStorage.getItem(`rating-${itemId}`)) || 0;
-    rating = Math.min((parseFloat(rating) + 0.1).toFixed(1), 5);
-    localStorage.setItem(`rating-${itemId}`, rating.toString());
-    updateDisplay(itemId);
-  });
-});
+// // Обработчик рейтинга
+// document.querySelectorAll('.star-button').forEach(btn => {
+//   btn.addEventListener('click', () => {
+//     const itemId = btn.dataset.id;
+//     let rating = parseFloat(localStorage.getItem(`rating-${itemId}`)) || 0;
+//     rating = Math.min((parseFloat(rating) + 0.1).toFixed(1), 5);
+//     localStorage.setItem(`rating-${itemId}`, rating.toString());
+//     updateDisplay(itemId);
+//   });
+// });
 // для обнуления разработчику показателей пользователей, функция для разработчика
-function resetAnalyticsData() {
-  // Получаем все ключи в localStorage
-  for (let i = 0; i < localStorage.length; i++) {
-    const key = localStorage.key(i);
-    // Проверяем, что ключ относится к нашим данным
-    if (key.startsWith('likes-') || key.startsWith('views-') || key.startsWith('rating-')) {
-      localStorage.setItem(key, '0'); // или localStorage.removeItem(key) для полного удаления
-    }
-  }
-  // Обновляем отображение для всех элементов
-  document.querySelectorAll('.project-card').forEach(card => {
-    const itemId = card.dataset.id;
-    updateDisplay(itemId);
-  });
-}
+// function resetAnalyticsData() {
+//   // Получаем все ключи в localStorage
+//   for (let i = 0; i < localStorage.length; i++) {
+//     const key = localStorage.key(i);
+//     // Проверяем, что ключ относится к нашим данным
+//     if (key.startsWith('likes-') || key.startsWith('views-') || key.startsWith('rating-')) {
+//       localStorage.setItem(key, '0'); // или localStorage.removeItem(key) для полного удаления
+//     }
+//   }
+//   // Обновляем отображение для всех элементов
+//   document.querySelectorAll('.project-card').forEach(card => {
+//     const itemId = card.dataset.id;
+//     updateDisplay(itemId);
+//   });
+// }
