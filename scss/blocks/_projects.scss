@@ -1,0 +1,156 @@
+.projects-card {
+  width: 100%;
+  background-color: #fff;
+  margin: 0 0 1px 0;
+  padding: 0 0 80px 0;
+}
+
+.projects {
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+
+  @media (max-width: 786px) {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+
+  &__wrapper {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__title {
+    font-weight: 400;
+    font-size: 56px;
+    line-height: 60px;
+    text-align: center;
+    margin-bottom: 30px;
+
+    @media (max-width: 456px) {
+      font-size: 32px;
+      line-height: 30px;
+    }
+
+    @media (max-width: 375px) {
+      font-size: 32px;
+    }
+
+  }
+
+  /* Карточка проекта */
+  .project-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    overflow: hidden;
+    padding: 0;
+    box-sizing: border-box;
+    transition: box-shadow 0.3s;
+
+  }
+
+  .project-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+
+  /* Стиль для изображений слайдера */
+  .project-card__images {
+    margin-bottom: 0;
+    align-items: center;
+    width: 100%;
+
+
+  }
+
+  .project-card__info {
+    padding: 10px 20px 30px 20px;
+
+  }
+
+
+  .slider {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+  }
+
+  .slides {
+    display: flex;
+    width: 100%;
+    transition: transform 0.5s ease;
+
+  }
+
+  /* Для изображений */
+  .slides__image {
+    width: 100%;
+    object-fit: contain;
+    display: flex;
+
+
+  }
+
+  button.slider__prev,
+  button.slider__next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    border: none;
+    color: #fff;
+    font-size: 1.2em;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 50%;
+
+  }
+
+  button.slider__prev {
+    left: 10px;
+  }
+
+  button.slider__next {
+    right: 10px;
+  }
+
+  /* Заголовок объекта проекта */
+  .project-card h3 {
+    margin: 10px 0;
+    font-size: 1.2em;
+
+    @media (max-width: 375px) {
+      font-size: 14px;
+    }
+  }
+
+  /* Стиль для кнопок и счетчиков */
+  button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2em;
+    margin-right: 5px;
+  }
+
+  .count {
+    margin-left: 5px;
+    font-weight: bold;
+  }
+}

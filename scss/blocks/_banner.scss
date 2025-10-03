@@ -1,0 +1,147 @@
+.banner {
+    position: relative;
+    padding-top: 132px;
+    overflow: hidden;
+    background-color: rgb(171, 214, 249);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    height: auto;
+    min-height: 400px;
+
+
+
+    &__overlay {
+        position: absolute;
+        top: 216px;
+        right: -10%;
+        width: 90%;
+        max-width: 600px;
+        padding: 0 20px;
+        background: transparent;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        text-align: center;
+        background: linear-gradient(270deg, #ccf4ee, #66a6ff, #4bb3f4);
+        background-size: 600% 600%;
+        animation: rainbowGradient 10s linear infinite, gradientShift 8s ease-in-out infinite;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        border-radius: 8px;
+        box-sizing: border-box;
+        transform: translateX(-50%);
+
+        @media (max-width: 456px) {
+            max-width: 200px;
+            right: -10%;
+        }
+    }
+
+    &__overlay-title {
+        color: aliceblue;
+        font-style: italic;
+        font-size: 2em;
+        line-height: 1.4;
+        word-wrap: break-word;
+        word-break: break-word;
+        white-space: normal;
+    }
+
+    &__photo {
+        width: 100%;
+        min-height: 828px;
+        height: 100%;
+        object-fit: cover;
+
+        @media (max-width: 456px) {
+            min-height: 628px;
+
+        }
+    }
+}
+
+@keyframes rainbowGradient {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@media (max-width: 786px) {
+    .banner {
+        padding-top: 60px;
+    }
+
+      .banner__overlay {
+        top: 100px;
+        max-width: 300px;
+        padding: 10px;
+        font-size: 1.5em;
+    }
+
+    .banner__overlay-title {
+        font-size: 20px;
+        /* Меньше для мобильных */
+    }
+
+}
+
+@media (max-width: 768px) {
+    .banner {
+        padding-top: 107px;
+    }
+
+    .banner__overlay {
+        top: 206px;
+        max-width: 300px;
+        padding: 10px;
+        font-size: 1.5em;
+    }
+
+    .banner__overlay-title {
+        font-size: 20px;
+        /* Меньше для мобильных */
+    }
+}
+
+@media (max-width: 588px) {
+    .banner {
+        padding-top: 60px;
+    }
+
+
+}
+
+@media (max-width: 480px) {
+    .banner {
+        padding-top: 60px;
+    }
+
+    .banner__overlay {
+        top: 130px;
+        font-size: 1.2em;
+    }
+
+    .banner__overlay-title {
+        font-size: 20px;
+    }
+}
+
+
+@media (max-width: 456px) {
+    .banner__overlay {
+        max-width: 200px;
+        right: -15%;
+    }
+
+    .banner__overlay-title {
+        font-size: 13px;
+        margin: 0;
+    }
+}

@@ -1,0 +1,334 @@
+.about {
+    margin: 0 0 80px;
+    padding: 160px 0 0 0;
+
+    @include vp-1023 {
+        margin: 0 0 60px;
+    }
+
+    @media (max-width: 786px) {
+        padding: 60px 0 0 0;
+    }
+
+
+
+    @include vp-414 {
+        margin: 0 0 50px;
+    }
+
+    &__wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 84px;
+
+        @media (max-width: 786px) {
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+
+        @include vp-414 {
+            gap: 50px;
+        }
+
+
+    }
+
+    &__image {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 210px 212px;
+        gap: 25px;
+
+
+        @include vp-1023 {
+            gap: 12px;
+        }
+
+        @media (max-width: 786px) {
+            gap: 10px;
+            grid-template-rows: 270px;
+
+        }
+
+        @media (max-width: 375px) {
+           grid-template-rows: 150px;
+        }
+
+
+    }
+
+
+
+    &__image-info {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        min-height: 465px;
+        height: 100%;
+        transform: rotate(-15deg);
+
+
+        @media (max-width: 786px) {
+            grid-template-columns: 1fr;
+            transform: none;
+            min-height: 261px;
+
+
+        }
+
+        @media (max-width: 375px) {
+            min-height: 150px;
+        }
+
+
+
+
+
+        &--full {
+            grid-column-start: 2;
+            grid-row-end: 3;
+            gap: 14px;
+            transform: rotate(15deg);
+
+            @media (max-width: 786px) {
+                display: none;
+                transform: none;
+
+            }
+        }
+
+        &--flat {
+            @media (max-width: 786px) {
+                transform: none;
+                width: 100%;
+                height: 260px;
+                min-height: 256px;
+
+            }
+
+            @include vp-414 {
+                gap: 5px;
+                width: 100%;
+            }
+
+            
+   
+
+        }
+    }
+
+    &__image-cosiness {
+        @include vp-1023 {
+            width: 228px;
+            height: 260px;
+
+        }
+
+        @media (max-width: 786px) {
+            width: 100%;
+            height: 260px;
+        }
+
+        @include vp-414 {
+            width: 100%;
+            height: 150px;
+      
+
+
+        }
+    }
+
+    &__image-decor {
+        @include vp-1023 {
+            width: 228px;
+            height: 260px;
+        }
+
+        @media (max-width: 786px) {
+            width: 100%;
+            height: 260px;
+        }
+
+        @include vp-414 {
+            width: 100%;
+            height: 150px;
+
+        }
+    }
+
+    &__image-furniture {
+        @include vp-1023 {
+            width: 228px;
+            height: 260px;
+        }
+
+        @media (max-width: 786px) {
+            width: 354px;
+            height: 260px;
+        }
+
+        @include vp-414 {
+            width: 180px;
+            height: 200px;
+
+        }
+    }
+
+
+
+
+    &__image-text {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: #141211;
+
+        @include vp-414 {
+            font-size: 14px;
+            line-height: 20px;
+        }
+
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        text-align: right;
+
+        @include vp-1023 {
+            gap: 0;
+            max-width: 708px;
+            margin: 0 auto;
+        }
+
+
+    }
+
+    &__content-title {
+
+        font-weight: 400;
+        font-size: 56px;
+        line-height: 60px;
+        text-align: right;
+        letter-spacing: -0.04em;
+        color: #141211;
+        margin: 0;
+
+        @include vp-1023 {
+            text-align: center;
+            font-size: 44px;
+            line-height: 56px;
+            margin: 0 0 20px;
+        }
+
+        @media (max-width: 786px) {
+            font-weight: 400;
+            font-size: 56px;
+            line-height: 60px;
+        }
+
+        @media (max-width: 456px) {
+            font-size: 40px;
+            line-height: 30px;
+        }
+
+        @include vp-414 {
+            font-weight: 400;
+            font-size: 40px;
+            line-height: 48px;
+            letter-spacing: -0.04em;
+            margin: 0 0 15px 0;
+        }
+
+        @media (max-width: 375px) {
+            font-size: 32px;
+        }
+    }
+
+    &__info-title {
+        font-weight: 400;
+        font-size: 56px;
+        line-height: 60px;
+
+        @media (max-width: 786px) {
+            margin: 0 0 40px 0;
+            text-align: center;
+
+        }
+
+        @media (max-width: 456px) {
+            font-size: 40px;
+            line-height: 30px;
+        }
+
+        @media (max-width: 375px) {
+            font-size: 32px;
+        }
+    }
+
+    &__content-description {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        text-align: right;
+        color: #141211;
+        margin: 0;
+
+        @include vp-1023 {
+            text-align: right;
+            margin: 0 0 30px;
+        }
+
+        @media (max-width: 786px) {
+            text-align: center;
+            margin-bottom: 0;
+        }
+
+        @include vp-414 {
+            font-size: 14px;
+            line-height: 20px;
+        }
+
+
+    }
+
+    &__content-link {
+        display: flex;
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 18px;
+        color: #141211;
+        padding: 21px;
+        width: 240px;
+        margin-left: auto;
+        border: 1px solid #D7CFCB;
+        align-items: center;
+        justify-content: center;
+
+        &:hover,
+        &:focus-visible {
+            background: #DEDED2;
+            color: #141211;
+        }
+
+        @include vp-1023 {
+            margin: 0 0 0 auto;
+        }
+
+        @include vp-767 {
+            margin: 0 auto;
+        }
+
+        @include vp-414 {
+            width: 200px;
+            padding: 18px;
+            font-size: 12px;
+            line-height: 16px;
+        }
+
+
+
+
+    }
+}

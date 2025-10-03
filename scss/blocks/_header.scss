@@ -1,0 +1,288 @@
+.header {
+  border-bottom: 1px solid rgb(127, 179, 239);
+  padding: 16px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  background-color: $color-hint-of-red;
+
+
+  @include vp-1023 {
+    padding: 18px 0 17px;
+
+  }
+
+  @include vp-767 {
+    padding: 14px 0;
+  }
+
+
+  @include vp-414 {
+    padding: 14px 0;
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    padding: 0 10px;
+
+    @include vp-1023 {
+      padding: 0 20px;
+    }
+
+    @media (max-width: 768px) {
+      gap: 0;
+      justify-content: flex-start;
+    }
+
+    @include vp-767 {
+      padding: 0;
+    }
+
+    @include vp-414 {
+      padding: 0;
+    }
+
+
+
+
+  }
+
+  &__logo-link {
+    align-items: center;
+    display: flex;
+    margin: 0 50px 0 0;
+
+    @include vp-1023 {
+      margin: 0;
+    }
+
+  }
+
+  &__logo-link svg {
+       @media (max-width: 786px) {
+      width: 300px;
+      height: 40px;
+    }
+    @media (max-width: 768px) {
+      width: 300px;
+      height: 80px;
+    }
+
+  
+
+
+    @media (max-width: 444px) {
+      width: 150px;
+      height: 40px;
+    }
+
+
+    @media (max-width: 375px) {
+      width: 110px;
+      height: 40px;
+    }
+
+
+  }
+
+  &__logo-icon {
+    align-self: flex-start;
+    border-radius: 6px;
+    flex-shrink: 0;
+    height: 40px;
+    width: 110px;
+
+    @include vp-1023 {
+      height: 36px;
+      width: 100px;
+    }
+
+    @include vp-767 {
+      height: 32px;
+      width: 90px;
+    }
+
+    @include vp-414 {
+      height: 28px;
+      width: 80px;
+    }
+  }
+
+  &__user-list {
+    display: flex;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    justify-content: flex-end;
+    width: 160px;
+
+    @include vp-1023 {
+      width: 120px;
+    }
+
+    @include vp-767 {
+      gap: 5px 20px;
+    }
+
+    @include vp-414 {
+      gap: 5px 15px;
+    }
+  }
+
+  &__user-link {
+    align-items: center;
+    background-color: transparent;
+    border: none;
+    color: $color-bokara-grey;
+    cursor: pointer;
+    display: flex;
+    flex-shrink: 0;
+    height: 24px;
+    justify-content: center;
+    padding: 0;
+    position: relative;
+    width: 24px;
+
+    @include vp-1023 {
+      height: 20px;
+      width: 20px;
+    }
+
+    @include vp-767 {
+      height: 18px;
+      width: 18px;
+    }
+
+    @include vp-414 {
+      height: 16px;
+      width: 16px;
+    }
+
+    &:last-child {
+      @include vp-1023 {
+        display: none;
+      }
+
+      @include vp-767 {
+        display: none;
+      }
+
+      @include vp-414 {
+        display: none;
+      }
+    }
+
+    &:hover,
+    &:focus-visible {
+      color: $color-moon-mist;
+    }
+  }
+
+  &__user-icon {
+    height: 24px;
+    pointer-events: none;
+    width: 24px;
+
+    @include vp-1023 {
+      height: 20px;
+      width: 20px;
+    }
+
+    @include vp-767 {
+      height: 18px;
+      width: 18px;
+    }
+
+    @include vp-414 {
+      height: 16px;
+      width: 16px;
+    }
+  }
+
+  &__burger {
+    background-color: transparent;
+    border: none;
+    display: none;
+    /* по умолчанию скрыт на больших экранах */
+    height: 32px;
+    left: 50%;
+    padding: 0;
+    position: absolute;
+    top: 50%;
+    transform: translate3d(-50%, -50%, 0);
+    width: 32px;
+
+    @include vp-1023 {
+      display: block;
+      /* показываем на средних устройствах */
+    }
+
+    @include vp-767 {
+      width: 28px;
+      height: 28px;
+    }
+
+    @include vp-414 {
+      width: 24px;
+      height: 24px;
+    }
+  }
+}
+
+/* Дополнительные медиазапросы для более точной настройки */
+@media(max-width: 1023px) {
+  .header {
+    padding: 15px 0;
+  }
+
+  /* Можно добавить дополнительные стили для устройств чуть меньше 1023px */
+}
+
+@media(max-width: 767px) {
+  .header {
+    padding: 12px 0;
+  }
+
+  .header__logo-link {
+    margin: 0;
+  }
+
+  .header__user-list {
+    width: 100%;
+    justify-content: center;
+    gap: 8px 10px;
+  }
+
+  .header__burger {
+    display: block;
+    /* показываем кнопку меню */
+  }
+}
+
+@media(max-width: 414px) {
+  .header {
+    padding: 10px 0;
+  }
+
+  .header__logo-icon {
+    height: 28px;
+    width: 80px;
+  }
+
+  .header__user-link {
+    height: 16px;
+    width: 16px;
+  }
+
+  .header__user-icon {
+    height: 16px;
+    width: 16px;
+  }
+}

@@ -1,0 +1,24 @@
+/* Global */
+/* ------------------------------------ */
+
+@import "global/_normalize.scss";
+@import "global/_variables";
+@import "global/_mixins";
+@import "global/_reboot";
+@import "global/_container";
+@import "global/_visually-hidden";
+@import "global/_fonts";
+
+
+
+/* Blocks */
+/* ------------------------------------ */
+@import "blocks/_header";
+@import "blocks/_footer";
+@import "blocks/_main_nav";
+@import "blocks/_banner";
+@import "blocks/_about";
+@import "blocks/_service";
+@import "blocks/_contacts";
+@import "blocks/_projects";
+

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="icon" href="images/sprite/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <link rel="preload" href="fonts/Unbounded-Regular.woff2" as="font" crossorigin="anonymous">
+    <link rel="preload" href="fonts/Unbounded-Medium.woff2" as="font" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>СМУ-80</title>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header__wrapper">
+                <a class="header__logo-link" href="#" aria-label="Ссылка на главную страницу">
+                    <svg width="400" height="100" viewBox="0 0 500 120" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Фон без рамки -->
+
+                        <!-- Строительный кран, символизирующий строительство -->
+                        <rect x="50" y="30" width="100" height="10" fill="#003366" />
+                        <rect x="140" y="20" width="10" height="40" fill="#003366" />
+                        <polygon points="150,20 170,10 170,30 150,40" fill="#003366" />
+                        <line x1="150" y1="20" x2="250" y2="80" stroke="#003366" stroke-width="4" />
+                        <rect x="240" y="75" width="30" height="10" fill="#003366" />
+
+                        <!-- Здание с окнами -->
+                        <rect x="280" y="60" width="80" height="50" fill="#6699CC" stroke="#003366" stroke-width="2" />
+                        <rect x="290" y="70" width="20" height="20" fill="#FFFFFF" />
+                        <rect x="315" y="70" width="20" height="20" fill="#FFFFFF" />
+                        <rect x="340" y="70" width="20" height="20" fill="#FFFFFF" />
+                        <rect x="290" y="95" width="20" height="20" fill="#FFFFFF" />
+                        <rect x="315" y="95" width="20" height="20" fill="#FFFFFF" />
+                        <rect x="340" y="95" width="20" height="20" fill="#FFFFFF" />
+
+                        <!-- Название компании -->
+                        <text x="250" y="110" font-family="Arial, sans-serif" font-size="24" fill="#003366"
+                            font-weight="bold" text-anchor="middle">
+                            ООО "СМУ-80"
+                        </text>
+                    </svg>
+                </a>
+                <nav class="main-nav">
+                    <ul class="main-nav__list">
+                        <li class="main-nav__item">
+                            <a class="main-nav__link" href="#about">О компании</a>
+                        </li>
+                        <li class="main-nav__item">
+                            <a class="main-nav__link" href="#services">Услуги</a>
+                        </li>
+                        <li class="main-nav__item">
+                            <a class="main-nav__link main-nav__link--active" href="#projects-card">Проекты</a>
+                        </li>
+                        <!-- <li class="main-nav__item">
+                            <a class="main-nav__link" href="#contacts">Контакты</a>
+                        </li> -->
+                    </ul>
+                </nav>
+
+            </div>
+            <!-- <button class="header__burger" type="button" aria-label="Кнопка открытия мобильного меню">
+                <svg class="header__burger-icon" width="32" height="32" aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#icon-burger"></use>
+                </svg>
+            </button> -->
+        </div>
+    </header>
+
+    <main>
+        <div class="banner">
+
+            <img class="banner__photo" src="images/banner2.webp" alt="Фото баннера">
+            <div class="banner__overlay">
+                <h2 class="banner__overlay-title">От идеи — к реальности, от реставрации — к совершенству.</h2>
+            </div>
+
+        </div>
+
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about__info-wrap">
+                    <div class="about__wrapper">
+                        <div class="about__image">
+                            <div class="about__image-info about__image-info--flat">
+                                <img class="about__image-cosiness " src="images/about-1.jpg" srcset="" width="321"
+                                    height="465" ; alt="Картинка уют для дома">
+                            </div>
+                            <div class="about__image-info ">
+                                <img class="about__image-decor" src="images/about-2.jpg" srcset="" width="321"
+                                    height="465" alt="Декор для дома">
+                            </div>
+                            <div class="about__image-info about__image-info--full ">
+                                <img class="about__image-furniture " src="images/about-3.jpg" width="320" height="180"
+                                    srcset="" alt="Картинка мебели для животных">
+                            </div>
+                        </div>
+                        <div class="about__content">
+                            <h2 class="about__content-title">О компании</h2>
+                            <p class="about__content-description">ООО &laquo;СМУ-80&raquo; работает в&nbsp;сфере
+                                строительства жилых и&nbsp;нежилых зданий
+                                с&nbsp;2012&nbsp;года. Компания
+                                базируется в&nbsp;Санкт-Петербурге и&nbsp;имеет лицензию на&nbsp;монтаж, обслуживание
+                                и&nbsp;ремонт средств пожарной
+                                безопасности зданий, что указывает на&nbsp;регулируемый характер части
+                                её&nbsp;деятельности.<br>
+                                Наша компания&nbsp;&mdash; надежный партнер
+                                в&nbsp;сфере строительства и&nbsp;реставрации, предоставляющий полный спектр услуг
+                                по&nbsp;текущему ремонту, реконструкции и&nbsp;капитальному ремонту зданий различного
+                                назначения. Мы&nbsp;реализуем проекты любой сложности&nbsp;&mdash; от&nbsp;современных
+                                жилых комплексов и&nbsp;офисных зданий до&nbsp;исторических памятников и&nbsp;объектов
+                                культурного наследия.<br>
+
+                                <b>Наши направления деятельности:</b><br>
+
+                                <b>Текущий ремонт зданий&nbsp;&mdash;</b> комплексные работы по&nbsp;поддержанию
+                                и&nbsp;обновлению существующих объектов, включая замену инженерных систем, косметическую
+                                отделку, восстановление фасадов и&nbsp;внутренних помещений.<br>
+                                <b>Реконструкция зданий&nbsp;&mdash;</b> модернизация и&nbsp;адаптация зданий под
+                                современные
+                                требования, расширение функциональности, перепланировка и&nbsp;улучшение архитектурных
+                                решений.<br>
+                                <b>Капитальный ремонт&nbsp;&mdash;</b> полное восстановление и&nbsp;укрепление
+                                конструкций,
+                                замена устаревших элементов, укрепление несущих конструкций, замена кровли
+                                и&nbsp;инженерных систем.<br>
+                                <b>Реставрация и&nbsp;сохранение объектов культурного наследия&nbsp;&mdash;</b> бережное
+                                восстановление исторических памятников с&nbsp;учетом всех требований сохранения
+                                оригинальных архитектурных и&nbsp;художественных ценностей, использование специальных
+                                технологий и&nbsp;материалов, соответствующих стандартам охраны наследия.
+                            </p><br>
+
+
+                        </div>
+                        <div class="about__info">
+                            <h2 class="about__info-title">Наши преимущества</h2>
+                            <ul>
+                                <li><strong>Профессиональный подход</strong> — команда сертифицированных специалистов с
+                                    высоким
+                                    уровнем компетенции.</li>
+                                <li><strong>Качество и надежность</strong> — используем только проверенные материалы и
+                                    современные технологии.</li>
+                                <li><strong>Соблюдение сроков</strong> — строгий контроль за графиком выполнения работ.
+                                </li>
+                                <li><strong>Индивидуальный подход</strong> — учитываем все пожелания клиента и
+                                    предлагаем
+                                    оптимальные решения.</li>
+                                <li><strong>Гарантия на выполненные работы</strong> — обеспечиваем качество и
+                                    долговечность
+                                    построенных объектов.</li>
+                            </ul>
+                            <p>Миссия компании — создавать комфортные и безопасные пространства, соответствующие
+                                современным
+                                стандартам и требованиям клиентов. Мы ценим доверие и стремимся к долгосрочному
+                                партнерству.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section class="services" id="services">
+            <div class="container">
+                <div class="services__wrapper">
+                    <h2 class="services__title">Услуги</h2>
+                    <div class="services__list">
+                        <!-- Текущий ремонт зданий -->
+                        <div class="service-card">
+                            <div class="service-card__icon">🛠️</div>
+                            <h3 class="service-card__title">Текущий ремонт зданий</h3>
+                            <p class="service-card__description">Обновление и поддержание существующих объектов:
+                                косметический ремонт, замена инженерных систем, восстановление фасадов и интерьеров.</p>
+                        </div>
+                        <!-- Реконструкция зданий -->
+                        <div class="service-card">
+                            <div class="service-card__icon">🏗️</div>
+                            <h3 class="service-card__title">Реконструкция и перепланировка</h3>
+                            <p class="service-card__description">Модернизация и адаптация зданий под современные
+                                требования, расширение и изменение назначения объектов.</p>
+                        </div>
+                        <!-- Капитальный ремонт -->
+                        <div class="service-card">
+                            <div class="service-card__icon">🔨</div>
+                            <h3 class="service-card__title">Капитальный ремонт</h3>
+                            <p class="service-card__description">Полное восстановление конструкций, укрепление и замена
+                                основных элементов для обеспечения долговечности.</p>
+                        </div>
+                        <!-- Реставрация объектов культурного наследия -->
+                        <div class="service-card">
+                            <div class="service-card__icon">🎨</div>
+                            <h3 class="service-card__title">Реставрация и сохранение наследия</h3>
+                            <p class="service-card__description">Восстановление исторических фасадов и интерьеров с
+                                соблюдением требований сохранения оригинальных элементов.</p>
+                        </div>
+                        <!-- Инжиниринговые услуги -->
+                        <div class="service-card">
+                            <div class="service-card__icon">📐</div>
+                            <h3 class="service-card__title">Проектирование и экспертиза</h3>
+                            <p class="service-card__description">Разработка проектной документации, инженерные изыскания
+                                и подготовка технических решений.</p>
+                        </div>
+                        <!-- Производство работ "под ключ" -->
+                        <div class="service-card">
+                            <div class="service-card__icon">🏗️</div>
+                            <h3 class="service-card__title">Производство работ "под ключ"</h3>
+                            <p class="service-card__description">Организация и контроль всех этапов строительства и
+                                ремонта для полного завершения проекта.</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects-card" class="projects-card">
+            <div class="container">
+                <div class="projects__wrapper">
+                    <h2 class="projects__title">Наши проекты</h2>
+                    <div class="projects">
+                        <!-- Карточка 1 -->
+                        <div class="project-card" data-id="item1">
+                            <div class="project-card__images">
+                                <div class="slider">
+                                    <div class="slides">
+                                        <img class="slides__image" src="images/gaz-1.jpeg" 
+                                            alt="Фото проекта 1" />
+                                        <img class="slides__image" src="images/gaz-2.jpeg"
+                                            alt="Фото проекта 2" />
+                                        <img class="slides__image" src="images/gaz-3.jpeg"
+                                            alt="Фото проекта 3" />
+                                        <img class="slides__image" src="images/gaz-4.jpeg"
+                                            alt="Фото проекта 4" />
+                                        <img class="slides__image" src="images/gaz-5.jpeg"
+                                            alt="Фото проекта 5" />
+                                        <img class="slides__image" src="images/gaz-6.jpeg"
+                                            alt="Фото проекта 6" />
+                                        <img class="slides__image" src="images/gaz-7.jpeg"
+                                            alt="Фото проекта 4" />
+                                        <img class="slides__image" src="images/gaz-8.jpeg"
+                                            alt="Фото проекта 5" />
+                                        <img class="slides__image" src="images/gaz-9.jpeg"
+                                            alt="Фото проекта 6" />
+
+
+                                    </div>
+                                    <button class="slider__prev" aria-label="Предыдущий слайд">←</button>
+                                    <button class="slider__next" aria-label="Следующий слайд">→</button>
+                                </div>
+                            </div>
+                            <div class="project-card__info">
+                                <h3>Объект: Бизнес-центр "Эриксон"</h3>
+                                <span>г. Санкт-Петербург, Большой Сампсониевский пр., 60 лит. А</span>
+                                <div>
+                                    <button class="like-button" data-id="item1">👍</button>
+                                    <span class="likes-count" data-id="item1">0</span>
+                                </div>
+                                <div>
+                                    <button class="view-button" data-id="item1">👁️</button>
+                                    <span class="views-count" data-id="item1">0</span>
+                                </div>
+                                <div>
+                                    <button class="star-button" data-id="item1">⭐</button>
+                                    <span class="rating-count" data-id="item1">0.0</span>
+                                </div>
+                            </div>
+                        </div>
+
+            
+                        </div>
+                        <!-- <button onclick="resetAnalyticsData()">Обнулить все показатели</button> -->
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- <section id="contacts" class="contacts">
+            <div class="container">
+                <div class="contacts__wrapper">
+                    <h2>Свяжитесь с нами</h2>
+                    <form id="contactForm" novalidate>
+                        <input type="text" id="name" placeholder="Введите имя" required>
+                        <input type="email" id="email" placeholder="Введите email" required>
+                        <textarea id="message" placeholder="Сообщение" rows="4" required></textarea>
+                        <button type="submit">Отправить</button>
+                    </form>
+                    <p class="success-message" id="successMessage"></p>
+                    <p class="error-message" id="errorMessage"></p>
+                </div>
+            </div>
+        </section> -->
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__columns">
+                <div class="footer__column">
+                    <h2 class="footer__title">Напиши нам, вот&nbsp;наши контакты</h2>
+                    <div class="footer__card">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1998.364479553978!2d30.25930841312697!3d59.942687074812525!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4696312bd896ba27%3A0xf65f890ed0ebe626!2zMTcg0LvQuNC9LiDQktCw0YHQuNC70YzQtdCy0YHQutC-0LPQviDQvtGB0YLRgNC-0LLQsCwgNTMsINCh0LDQvdC60YIt0J_QtdGC0LXRgNCx0YPRgNCzLCAxOTkxNzg!5e0!3m2!1sru!2sru!4v1759387976463!5m2!1sru!2sru"
+                            width="500" height="350" style="border-radius:15px; border: 0;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+
+                </div>
+                <div class="footer__column">
+                    <div class="footer__contacts">
+                        <span class="footer__contacts-title">Почта:</span>
+                        <a class="footer__contacts-link" href="mailto:cmy@mail.ru">cmy-80@mail.ru</a>
+
+                    </div>
+                    <div class="footer__contacts">
+                        <span class="footer__contacts-title">Адрес:</span>
+                        <a class="footer__contacts-link" href="#">г. Санкт-Петербург, 17-я линия В.О. д. 53 к.13 литера
+                            А.</a>
+                        <p class="footer__adress">ПН-ПТ с 09:00 до 18:00</p>
+                        <p class="footer__rekvizits">ИНН 7806491519 КПП 780101001 ОГРН 1127847649148</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__columns">
+                <div class="footer__column">
+                    <a class="footer__logo" href="#">
+                        <!-- <svg class="footer__logo-icon" width="354" height="19" aria-hidden="true">
+                            <use xlink:href="images/sprite.svg#icon-logo-header"></use>
+                        </svg> -->
+                    </a>
+                    <p class="footer__copyright">© 2025 Строительная компания ООО "Сму-80". Все права защищены.<a
+                            href="privacy-policy.html" class="footer__copyright-link">Политика обработки и
+                            защиты персональных данных</a>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,80 @@
+.contacts {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+
+    &__wrapper {
+        max-width: 500px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    h2 {
+        font-weight: 400;
+        font-size: 56px;
+        line-height: 60px;
+        margin-bottom: 30px;
+        color: #333;
+    }
+}
+
+/* Стили формы */
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contactForm input,
+#contactForm textarea {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+    border-color: #007BFF;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+    outline: none;
+}
+
+#contactForm button {
+    padding: 12px 20px;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#contactForm button:hover {
+    background-color: #0056b3;
+}
+
+/* Сообщения об успехе и ошибке */
+.success-message,
+.error-message {
+    margin-top: 15px;
+    font-size: 1em;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.success-message {
+    color: #155724;
+    background-color: #d4edda;
+    display: none;
+    /* по умолчанию скрыто, показывать при успехе */
+}
+
+.error-message {
+    color: #721c24;
+    background-color: #f8d7da;
+    display: none;
+    /* по умолчанию скрыто, показывать при ошибке */
+}
